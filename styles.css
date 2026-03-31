@@ -1,0 +1,76 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --rosa-pastel: #F8BBD0;
+    --verde-menta: #B2F2D7;
+    --branco-puro: #FFFFFF;
+    --preto-puro:#000000;
+    --fonte-titulo: 'Archivo Black', sans-serif;
+    --fonte-corpo: 'Roboto', sans-serif;
+}
+
+#menu{
+    width: 100%;
+    height: auto;
+    background-color: var(--rosa-pastel);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#menu img{
+    width: 50%;
+}
+
+#texto{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 30px;
+    font-size: 40px;
+    font-family: var(--fonte-corpo);
+}
+
+#sorvete{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 30px;
+    gap: 20px;
+}
+
+.caixasorvete{
+    width: 80px;
+    height: 80px;
+    border: 1px solid var(--rosa-pastel);
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--fonte-corpo);
+    color: var(--branco-puro);
+}
+
+@media (max-width: 700px) {
+    .caixasorvete{
+        background-color: var(--rosa-pastel);
+    }
+
+    #texto p{
+        color: var(--preto-puro);
+    }
+}
+
+@media (min-width: 701px) {
+    .caixasorvete{
+        background-color: var(--verde-menta);
+    }
+    #texto p{
+        color: var(--rosa-pastel);
+    }
+}
+
+
